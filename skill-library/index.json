@@ -1,0 +1,60 @@
+{
+  "skills": [
+    {
+      "name": "classroom-questioning-z",
+      "id": "z-teacher-questioning-001",
+      "title": "课堂追问——\"方便\"背后的理解盲区",
+      "teacher": "Z老师",
+      "scene_type": "师生沟通/课堂追问",
+      "tags": ["追问技巧", "概念理解", "情境化教学", "课堂互动"],
+      "subjects": ["历史", "文科通用"],
+      "grade_levels": ["初中", "高中"],
+      "difficulty": "⭐⭐",
+      "created": "2026-07-03",
+      "version": 1,
+      "summary": "遇到学生的表面正确词，用递进式三层追问把理解从词汇层推进到逻辑层"
+    },
+    {
+      "name": "poverty-aid-ethics-x",
+      "id": "x-teacher-ethics-001",
+      "title": "贫困资助保密与物权赔偿冲突的调解",
+      "teacher": "X老师",
+      "scene_type": "班主任工作/伦理决策",
+      "tags": ["伦理决策", "学生冲突", "保密原则", "赔偿调解"],
+      "subjects": ["班主任工作"],
+      "grade_levels": ["小学", "初中"],
+      "difficulty": "⭐⭐⭐",
+      "created": "2026-07-03",
+      "version": 1,
+      "summary": "分步调解、有限披露、关系修复——在贫困资助信息保密与学生财产赔偿之间找到平衡"
+    },
+    {
+      "name": "post-competition-team-restore-vp",
+      "id": "vp-team-restore-001",
+      "title": "竞聘后的团队关系重建——不给名分，但给角色",
+      "teacher": "副校长",
+      "scene_type": "学校管理/团队关系",
+      "tags": ["团队管理", "竞聘后重建", "激励", "领导力"],
+      "subjects": ["学校管理"],
+      "grade_levels": ["通用"],
+      "difficulty": "⭐⭐⭐⭐",
+      "created": "2026-07-03",
+      "version": 1,
+      "summary": "程序正确后，用三步重建法让落选者从局外人变回参与者"
+    },
+    {
+      "name": "adolescent-self-harm-crisis-intervention-chen",
+      "id": "adolescent-self-harm-crisis-intervention-chen-001",
+      "title": "用爱托住下坠的灵魂——高学业压力学生自伤自杀危机干预",
+      "teacher": "陈老师（高中专职心理教师）",
+      "scene_type": "心理危机干预/自伤自杀干预",
+      "tags": ["自伤干预", "自杀预防", "危机评估", "家庭合作", "认知重构"],
+      "subjects": ["心理健康"],
+      "grade_levels": ["高中"],
+      "difficulty": "★★★★★",
+      "created": "2026-07-03",
+      "version": 1,
+      "summary": "高学业压力导致的自伤自杀危机干预策略：三段式模型含风险分级决策、家长转化技术、安全应对卡片、家庭沟通重塑，附带四层Plan B预案。"
+    }
+  ]
+}
